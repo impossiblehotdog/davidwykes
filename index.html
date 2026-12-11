@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Wykes portfolio</title>
+<meta name="claude:search" content="Draft portfolio website for a design leader, filled with the projects, pictures and text from his current site. A minimal black-on-white layout with lots of white space, an oversized name that shrinks into the header as you scroll, pictures that reveal as they scroll into view, a cover that grows into each project page, three pinned featured projects, and a Projects timeline listing all the work newest first, with the client on each line, filters by sector such as coffee, medical, fitness and retail, and a hover preview. Each project opens a page with role, client, awards, write-up and image gallery. Also has About, Now and Contact pages and a request-access wall for one confidential project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: gallery-white and black grotesk. An oversized name, pictures packed tight, small medium-weight labels, grey for whatever isn't selected. */
+:root{--bg:#fff;--ink:#000;--mute:#A8A8A8;--soft:#6B6B6B;--line:#E4E4E4;--tint:#F3F3F1;--f:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif}
+:root{color-scheme:light}
+*{box-sizing:border-box}html{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 14px/1.3 var(--f);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}h1,h2,h3{margin:0;font-weight:500;letter-spacing:-.035em;line-height:.9;text-wrap:balance}
+p{margin:0}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{padding:0 12px}@media(min-width:900px){.wrap{padding:0 16px}}
+.g{color:var(--mute)}[hidden]{display:none!important}
+.ph{position:relative;overflow:hidden;background:var(--tint)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg)}
+header .wrap{display:flex;justify-content:space-between;gap:16px;height:52px;align-items:center}
+nav{display:flex;gap:14px}
+nav a{color:var(--mute);padding:6px 0}nav a[aria-current],nav a:hover{color:var(--ink)}
+footer.note{font-size:12px;color:var(--mute);padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line);margin-top:24px}
+</style>
+
+<header><div class="wrap">
+  <a class="home" href="#work">David Wykes</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#now">Now</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<!-- WORK -->
+<section id="v-work" class="view">
+<style>
+.name{font-size:6.88vw;line-height:.86;letter-spacing:-.045em;white-space:nowrap;margin:clamp(36px,7vw,104px) 0 clamp(48px,7vw,104px) -.04em;animation:up .9s cubic-bezier(.2,.7,.2,1) both;
+ position:sticky;top:16px;z-index:6;pointer-events:none;transform-origin:0 0;scale:var(--s,1);translate:calc(var(--k,0) * .04em) 0}
+body.at-work header .home{visibility:hidden}
+#v-work>.wrap{display:flow-root}
+.rv{clip-path:inset(100% 0 0 0)}
+.rv img{scale:1.08;transition:scale 1.5s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{clip-path:inset(0 0 0 0);transition:clip-path 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.rv.in img{scale:1}
+.rt{opacity:0;transform:translateY(10px)}
+.rt.in{opacity:1;transform:none;transition:opacity .7s ease var(--d,0ms),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms),color .2s}
+.now,.now img{transition:none!important}
+.vt{view-transition-name:hero}
+::view-transition-group(hero){animation-duration:.75s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.4s}
+@media (prefers-reduced-motion:reduce){.name{position:static;scale:1;translate:none}body.at-work header .home{visibility:visible}.rv{clip-path:none}.rv img{scale:1}.rt{opacity:1;transform:none}}
+@keyframes up{from{transform:translateY(.12em);opacity:0}}
+.cols{display:grid;gap:72px;padding-bottom:clamp(80px,12vw,180px)}
+@media(min-width:900px){.cols{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.cols>:last-child{grid-column:span 3}.side{position:sticky;top:76px;align-self:start}}
+.side .ph{aspect-ratio:1/1;width:calc(50% - 10px)}
+.side>p.lbl{visibility:hidden;font-size:14px;line-height:1.3;letter-spacing:0;margin:0 0 14px}
+@media(min-width:900px){.side .ph{width:100%}}
+.side>p{font-size:clamp(17px,1.4vw,19px);line-height:1.22;letter-spacing:-.012em;max-width:19em;margin:20px 0 28px}
+.side .links{display:grid;gap:4px}
+.side .links a{color:var(--mute)}.side .links a:hover{color:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:0 .42em;font-size:clamp(32px,4.2vw,62px);margin-bottom:22px}
+.tabs button,.flt button{background:none;border:0;padding:0;cursor:pointer;color:var(--mute);font-weight:500;letter-spacing:inherit;transition:color .2s}
+.tabs button[aria-pressed="true"],.flt button[aria-pressed="true"],.tabs button:hover,.flt button:hover{color:var(--ink)}
+.flt{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:48px;min-height:18px}
+.flt .n{font-variant-numeric:tabular-nums;opacity:.6}
+.pin{padding-bottom:clamp(72px,9vw,128px)}
+.lbl{margin-bottom:14px}
+.pins{display:grid;grid-template-columns:1fr 1fr;gap:40px 20px;align-items:start}
+.pins .card:first-child{grid-column:1/-1}
+@media(min-width:900px){.pins{grid-template-columns:repeat(3,1fr);gap:32px}.pins .card:first-child{grid-column:auto}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:56px 20px;align-items:start}
+@media(min-width:900px){.grid{gap:96px 32px}}
+.card{display:block;min-width:0}
+.card p{padding-top:10px;line-height:1.3}
+.card .ph img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.025)}
+.lock{position:absolute;left:8px;top:8px;z-index:1;background:var(--ink);color:var(--bg);font-size:11px;padding:4px 7px}
+.ph.locked img{filter:blur(14px) saturate(.6);transform:scale(1.15)}
+/* timeline */
+.tl h3{font-size:clamp(22px,2.2vw,30px);letter-spacing:-.025em;padding:64px 0 16px}
+.tl section:first-child h3{padding-top:0}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:2px 16px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline;transition:color .2s}
+.tl section>.row:last-child{border-bottom:1px solid var(--line)}
+.row .y{font-variant-numeric:tabular-nums}
+.row .c{grid-column:2;color:var(--mute)}.row .r{display:none}
+@media(min-width:900px){.row{grid-template-columns:96px minmax(0,5fr) minmax(0,3fr) minmax(0,3fr)}.row .c{grid-column:auto}.row .r{display:block;color:var(--mute)}}
+@media(hover:hover){.tl:hover .row{color:var(--mute)}.tl:hover .row .c,.tl:hover .row .r{color:var(--line)}.tl .row:hover,.tl .row:hover .c,.tl .row:hover .r{color:var(--ink)}}
+.peek{position:fixed;left:0;top:0;z-index:20;width:300px;pointer-events:none;opacity:0;transition:opacity .2s}
+.peek.on{opacity:1}
+@media(hover:none),(max-width:899px){.peek{display:none}}
+</style>
+<div class="wrap">
+  <h1 class="name">David Wykes</h1>
+  <div class="cols">
+    <div class="side">
+      <p class="g lbl" aria-hidden="true">Featured</p>
+      <div class="ph rv" data-k="portrait"><img src="img/about/00.jpg" alt="Black and white portrait of David Wykes, smiling, in glasses and a dark overshirt"></div>
+      <p>Award-winning industrial designer and design leader, most recently VP of Design at Starbucks. Looking for a VP or Chief Design Officer role at a company that makes well-made things that last.</p>
+      <div class="links"><a href="mailto:dhwykes@gmail.com">dhwykes@gmail.com</a><a href="https://www.linkedin.com/in/david-wykes-0a0b4b2/">LinkedIn</a><a href="https://www.instagram.com/mrwykes/">Instagram</a></div>
+    </div>
+    <div>
+      <div class="pin"><p class="g lbl">Featured</p><div class="pins" id="pins"></div></div>
+      <h2 class="tabs">Projects</h2>
+      <div class="flt" id="flt"></div>
+      <div id="out"></div>
+    </div>
+  </div>
+</div>
+<img class="peek" id="peek" alt="">
+</section>
+
+<!-- PROJECT -->
+<section id="v-project" class="view" hidden>
+<style>
+.back{display:inline-block;margin:28px 0 56px;color:var(--mute)}.back:hover{color:var(--ink)}
+.pj h1{font-size:clamp(44px,10vw,160px);letter-spacing:-.045em;margin:0 0 .16em -.03em;max-width:9em}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 16px;margin:24px 0 72px}
+@media(min-width:900px){.facts{grid-template-columns:repeat(4,1fr)}}
+.facts dt{color:var(--mute);margin-bottom:2px}.facts dd{margin:0}
+.copy{display:grid;gap:.8em;max-width:34em;font-size:clamp(17px,1.7vw,22px);line-height:1.2;letter-spacing:-.015em;padding-bottom:40px}
+@media(min-width:900px){.copy{margin-left:33.33%}.films{margin-left:33.33%}}
+.copy .todo{font-size:14px;letter-spacing:0;color:var(--soft);background:var(--tint);padding:10px 12px}
+.films{display:flex;flex-wrap:wrap;gap:6px 18px;padding-bottom:72px}
+.films a{border-bottom:1px solid var(--ink);padding-bottom:1px}.films a:hover{color:var(--soft);border-color:var(--soft)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-bottom:96px;align-items:start}
+@media(min-width:900px){.gal{gap:24px}}
+.gal .ph.w{grid-column:1/-1}
+.gal .ph img{object-fit:contain;background:#fff}
+.next{display:block;padding:24px 0 96px;border-top:1px solid var(--line)}
+.next strong{display:block;font-weight:500;font-size:clamp(36px,7vw,110px);letter-spacing:-.04em;line-height:.92;color:var(--mute);margin-top:6px;transition:color .3s}
+.next:hover strong{color:var(--ink)}
+.wall{max-width:460px;padding:8px 0 64px}
+.wall>p{font-size:18px;line-height:1.25;margin-bottom:22px}
+form{display:grid;gap:12px}
+label{display:grid;gap:5px;color:var(--soft)}
+input,textarea{background:var(--bg);border:0;border-bottom:1px solid var(--ink);padding:8px 0;border-radius:0;width:100%;font-size:16px}
+textarea{min-height:84px;resize:vertical}
+.btn{justify-self:start;background:var(--ink);color:var(--bg);border:0;padding:11px 16px;cursor:pointer;font-weight:500}
+.btn:hover{background:var(--soft)}
+.msg{background:var(--tint);padding:10px 12px;color:var(--soft)}
+.or{margin:30px 0 12px;color:var(--mute)}
+</style>
+<div class="wrap pj" id="pj"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="v-about" class="view" hidden>
+<style>
+.page{padding-top:clamp(24px,5vw,72px);padding-bottom:120px}
+.page h1{font-size:clamp(48px,12vw,190px);letter-spacing:-.05em;margin:0 0 .35em -.035em}
+.two{display:grid;gap:32px}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px}}
+.prose{display:grid;gap:.8em;max-width:34em;font-size:clamp(18px,1.9vw,26px);line-height:1.15;letter-spacing:-.02em}
+.prose .note{font-size:13px;letter-spacing:0;line-height:1.3;color:var(--mute)}
+.list{display:grid;gap:18px;margin-top:40px;max-width:640px}
+.list>div{display:grid;grid-template-columns:76px 1fr;gap:8px}
+.list a{border-bottom:1px solid var(--line)}.list a:hover{border-color:var(--ink)}
+.aw{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.aw b{font-weight:500;color:var(--mute);margin-right:10px;font-variant-numeric:tabular-nums}
+</style>
+<div class="wrap page">
+  <h1>Hello, I'm David.</h1>
+  <div class="two">
+    <div class="ph" style="aspect-ratio:3/4;align-self:start;max-width:520px"><img src="img/about/00.jpg" alt="Black and white portrait of David Wykes, smiling, in glasses and a dark overshirt"></div>
+    <div>
+      <div class="prose">
+        <p>I'm an award-winning executive design leader with 25+ years of agency and in-house experience across consumer, technology, medical, retail and hospitality sectors. Most recently I was VP of Design at Starbucks.</p>
+        <p>My roots are in industrial design. I studied it at Northumbria University, and I've spent my career designing physical products, from espresso machines and ultrasound systems to projectors, shavers and furniture, as well as leading the teams that make them.</p>
+        <p>I care about work that is inventive, good to look at and carefully thought through, and I find the process as interesting as the result. I like solving problems with other people.</p>
+        <p>Next, I'd like to lead design at a company that makes high-quality things built to last.</p>
+        <p class="note">First paragraph is from David's current site. The rest is drafted for him to edit.</p>
+      </div>
+      <div class="list">
+        <div><span class="g">Clients</span><span>Starbucks, Hewlett Packard, Samsung, Braun, SC Johnson (Glade and Ziploc), Microsoft, Intel, AMESCO, Boeing, FujiFilm SonoSite, DIRECTV, 53, Benesol</span></div>
+        <div><span class="g">Awards</span><ul class="aw">
+          <li><b>2022</b>IDEA Gold and Core77 Winner, Clover Vertica Brewer</li>
+          <li><b>2020</b>IDEA Silver and Core77 Winner, Phantom (Oviso) Espresso Machine</li>
+          <li><b>2020</b>IDEA Bronze and Core77 Notable, Starbucks IVY Pour Over</li>
+          <li><b>2016</b>IDEA Silver, FujiFilm SonoSite SII Ultrasound Machine</li>
+          <li><b>2008</b>Spark Design Award Bronze, Paperclip Lamp</li>
+          <li><b>2007</b>Chicago Athenaeum Good Design Award, HP TouchSmart PC</li>
+          <li><b>2006</b>iF Award and IDEA Bronze, Samsung Portable Digital Projector</li>
+        </ul></div>
+        <div><span class="g">Education</span><span>BA, Industrial Design, Northumbria University</span></div>
+        <div><span class="g">CV</span><span>Available on request. <a href="#contact">Get in touch</a></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- NOW -->
+<section id="v-now" class="view" hidden>
+<style>
+.posts{display:grid;gap:28px 8px}
+@media(min-width:900px){.posts{grid-template-columns:repeat(3,1fr)}}
+.post .ph{aspect-ratio:4/3;display:grid;place-items:center;color:var(--mute)}
+.post h2{font-size:28px;letter-spacing:-.03em;line-height:1;margin:8px 0 6px}
+.post p{color:var(--soft);max-width:30em}
+.lede{max-width:30em;font-size:clamp(18px,1.9vw,26px);line-height:1.15;letter-spacing:-.02em;margin:0 0 40px}
+</style>
+<div class="wrap page">
+  <h1>Now</h1>
+  <p class="lede">Short notes on what I'm working on and what I find interesting in design at the moment.</p>
+  <div class="posts">
+    <article class="post"><div class="ph">Sample post</div><h2>Trifle</h2><p>A place for Trifle: what it is, why David is making it and how it's going.</p></article>
+    <article class="post"><div class="ph">Sample post</div><h2>Something well made</h2><p>An object, space or brand David admires, with a few lines on why it works.</p></article>
+    <article class="post"><div class="ph">Sample post</div><h2>A view on design today</h2><p>A short opinion piece. These show employers how David thinks, which a finished project can't.</p></article>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="v-contact" class="view" hidden>
+<div class="wrap page">
+  <h1>Let's talk.</h1>
+  <div class="two">
+    <div>
+      <div class="prose"><p>I'm open to design leadership roles and to collaborations on well-made products, places and brands.</p></div>
+      <div class="list">
+        <div><span class="g">Connect</span><span><a href="mailto:dhwykes@gmail.com">dhwykes@gmail.com</a></span></div>
+        <div><span class="g">Follow</span><span><a href="https://www.linkedin.com/in/david-wykes-0a0b4b2/">LinkedIn</a><br><a href="https://www.instagram.com/mrwykes/">Instagram @mrwykes</a></span></div>
+        <div><span class="g">Based</span><span>Seattle</span></div>
+      </div>
+    </div>
+    <form id="cform" novalidate style="max-width:460px">
+      <label for="c-name">Your name<input id="c-name" autocomplete="name"></label>
+      <label for="c-email">Email<input id="c-email" type="email" autocomplete="email"></label>
+      <label for="c-note">What would you like to talk about?<textarea id="c-note"></textarea></label>
+      <button class="btn">Send message</button>
+      <p class="msg" id="c-msg" hidden>This draft can't send messages yet. The form gets connected to David's email when the site goes live.</p>
+    </form>
+  </div>
+</div>
+</section>
+</main>
+<footer class="wrap note">Draft. Pictures and project text come from davidwykes.com. Featured picks, most years and the Now page still need David.</footer>
+
+<script>
+const ERAS={sbx:'Starbucks',cli:'Clients and startups',oth:'Other'};
+const CATS={coffee:'Coffee',retail:'Retail',medical:'Medical',wellness:'Fitness and wellness',consumer:'Consumer products',devices:'Devices',digital:'Digital and TV',brand:'Brand identity',strategy:'Strategy'};
+const P=[{"id":"clover-vertica","cv":"home/17","cd":[1200,675],"t":"Clover Vertica","c":"Starbucks","r":"Design Director","y":2022,"est":0,"aw":"IDEA Gold and Core77 Winner, 2022","e":"sbx","f":2,"tx":["At the heart of the Starbucks brand is a passion for coffee and a relentless drive to reimagine the coffee experience. We have been on a journey to create the perfect cup, any time, every time.","Clover Vertica represents the pinnacle of that pursuit, combining advanced engineering and accessible, sustainable industrial design with a passion for coffee and customer service. With Clover Vertica, Starbucks is once again elevating the craft of coffee brewing, making our customers' days better while ushering in a new era in coffeehouse culture.","Clover Vertica is one of the first pieces of equipment developed at Starbucks using our inclusive design tools, a proprietary process that ensures the widest possible range of partners can operate our equipment. It will be the most accessible brewer in our stores, and potentially in the industry.","Working in partnership with Ziba and the internal creative team we developed a new name and identity."],"fm":["https://vimeo.com/885876776"],"g":[[1200,675],[1200,846],[1080,487],[1024,683],[880,680],[880,680],[880,659],[1200,432],[1200,775]],"lock":0,"tg":["coffee"]},{"id":"oviso","cv":"home/00","cd":[1200,672],"t":"Oviso","c":"Starbucks","r":"Design Director","y":2021,"est":0,"aw":"IDEA Silver and Core77 Winner, 2020","e":"sbx","f":1,"tx":["We wondered: how are our baristas and customers able to connect over coffee when the front-bar positioning and large size of our espresso machines are obscuring the baristas and the espresso craft? By moving the espresso engine below the counter and incorporating bottom-fill espresso glasses we were able to open up the bar and, as if by magic, present delicious, swirling coffee and smooth crema right before our customers' eyes.","Initially developed and tested as a prototype in 2017, the Starbucks Engineering and Industrial Design teams partnered closely with long-term supplier Thermoplan of Switzerland to commercialize Oviso, which debuted in Seattle in 2021.","Oviso is being rolled out across Reserve stores around the world."],"fm":["https://vimeo.com/885761319"],"g":[[1200,672],[720,405],[1200,720],[1092,539],[1080,434],[1200,927],[1200,1500],[1200,582],[1200,887],[800,400]],"lock":0,"tg":["coffee"]},{"id":"green-thread-design-strategy","cv":"home/03","cd":[1200,675],"t":"The Green Thread Equipment Design Strategy","c":"Starbucks","r":"Director","y":null,"est":0,"aw":"","e":"sbx","f":0,"tx":["The Green Thread Equipment Design Strategy is a thoughtful design approach for “engine” (production kitchen) elements that considers partners (baristas), customers and brand, enabling the coffee giant to deliver “only at Starbucks” moments.","Developed in partnership with Business Strategy, Equipment R&D and Global Concepts Industrial Design, the Green Thread helps teams quickly move forward, together, while staying true to the company's identity and values."],"fm":["https://vimeo.com/907299156"],"g":[[1200,675],[1200,768],[1200,675],[1200,675],[1200,531],[1200,515],[1200,750]],"lock":0,"tg":["coffee","strategy"]},{"id":"mastrena-iii","cv":"home/01","cd":[1200,800],"t":"Mastrena III","c":"Starbucks","r":"","y":null,"est":0,"aw":"","e":"sbx","f":0,"tx":[],"fm":[],"g":[[1200,800]],"lock":0,"tg":["coffee"]},{"id":"starbucks-ivy-pour-over","cv":"home/19","cd":[1200,800],"t":"IVY Pourover","c":"Starbucks","r":"Design Director","y":2020,"est":0,"aw":"IDEA Bronze and Core77 Notable, 2020","e":"sbx","f":0,"tx":["The goal of the Starbucks Reserve IVY Pourover was to reclaim coffee leadership with an iconic brew method invented by Melitta Bentz in 1908. We explored a wide range of form factors and materials to ensure optimal coffee bloom, flow and operation. As well as reflecting the heritage of brew cone design, the contoured grooves allow for ideal airflow between the walls of the cone and paper filter, and a small lip on the outlet hole stops tracing and dribbling, creating a perfect stream of coffee into the cup.","The Starbucks Reserve IVY Pourover is also one of the first pieces of behind-the-bar equipment to be sold as merchandise in store, promoting whole bean coffee sales. To enable this we designed the cone to fit into a variety of different formats. Whether on a stand, on a Mod Bar system or an on-cup adapter, this pour-over fits in store and at home, delivering the perfect cup every time."],"fm":[],"g":[[1200,800],[1200,377],[1200,870],[1200,800],[1200,750],[1200,1800],[1200,1800],[1200,1800],[1200,1800],[1200,806],[1200,800],[1200,1800],[1200,960],[1200,815]],"lock":0,"tg":["coffee","consumer"]},{"id":"new-project-3","cv":"home/30","cd":[1200,675],"t":"Covid Response","c":"Starbucks","r":"","y":2020,"est":0,"aw":"","e":"sbx","f":0,"tx":["In an effort to keep stores open, my team was enlisted to rapidly develop solutions that would ensure partner and customer safety.","We helped the operations teams create clear and engaging store layout guidance documents to share with store managers.","We rapidly generated Covid shield solutions that needed to be simple enough for store partners to assemble and organize, as well as looking as clean and elegant as possible. A Reserve store demonstrates how the shields were successfully designed to blend into the store environment."],"fm":["https://vimeo.com/890681853"],"g":[[1200,675],[1200,812],[1200,890],[1200,822],[1200,776],[1200,776]],"lock":0,"tg":["retail"]},{"id":"draft-nitro","cv":"home/18","cd":[1200,675],"t":"Draft Nitro","c":"Starbucks","r":"Design Director","y":2016,"est":0,"aw":"","e":"sbx","f":0,"tx":["Launched in 2016, Starbucks Nitro Cold Brew Coffee aimed to establish a bold and distinctive presence in cafes, enticing customers to try this uniquely “grown-up” beverage. Drawing inspiration from draft beer, we developed a font badging system reminiscent of those found in bars. In collaboration with the Starbucks Creative Studio, we created metal and enamel badges designed to attach to fonts, along with luxurious wooden tap handles. The finishing touches on the handles mirrored the enticing cascade of nitro beverages, resulting in a visually appealing and cohesive system. Baristas embraced the look and feel of this system, contributing to its success."],"fm":[],"g":[[1200,675],[1200,600],[1200,686],[1200,558],[1200,675],[1200,730],[1200,830],[1200,830],[1200,686]],"lock":0,"tg":["coffee","brand"]},{"id":"cloud-bar","cv":"home/32","cd":[1200,671],"t":"Cloud Bar","c":"Starbucks","r":"","y":null,"est":0,"aw":"","e":"sbx","f":0,"tx":["Post-It to pilot in 90 days and $90K.","Cloud Bar was the result of an internal sprint focused on building more afternoon business."],"fm":["https://vimeo.com/890448167"],"g":[[1200,671],[1138,297],[1138,662],[1200,675],[1200,675],[1200,1600],[1200,788],[1200,828],[1200,801],[1200,900],[1200,801],[1200,706],[1080,360],[1138,662],[1200,675]],"lock":0,"tg":["coffee","retail"]},{"id":"sonosite-edge-ii","cv":"home/25","cd":[1200,801],"t":"Pick Up Fixture","c":"Starbucks","r":"","y":null,"est":0,"aw":"","e":"sbx","f":0,"tx":["The pick-up fixture, initially designed to assist baristas in consolidating, staging and handing over beverages and food to customers, is currently undergoing an evolution to become a universal solution for all stores. Emphasizing rigorous testing, the design places a significant focus on simplicity in assembly, ease of use and straightforward cleaning processes. The riser is engineered to be flat-packed, ensuring cost-effective and space-efficient shipping for increased practicality in deployment across various locations."],"fm":[],"g":[[1200,801],[400,400],[1080,1080],[1200,900],[1200,562]],"lock":0,"tg":["retail"]},{"id":"strabucks-reusable-cup","cv":"home/28","cd":[1033,714],"t":"Reusable Cup","c":"Starbucks","r":"","y":null,"est":0,"aw":"","e":"sbx","f":0,"tx":["In alignment with our sustainability objectives, we are actively working to eliminate single-use plastics. As part of this commitment, we are in the process of developing a reusable cup option for our customers. This initiative reflects our dedication to reducing environmental impact and promoting sustainable practices."],"fm":[],"g":[[1033,714]],"lock":0,"tg":["coffee","consumer"]},{"id":"the-ruse","cv":"home/02","cd":[1200,800],"t":"SonoSite SII Point-of-Care Ultrasound","c":"FujiFilm SonoSite","r":"Design Director","y":2016,"est":0,"aw":"IDEA Silver, 2016","e":"cli","f":3,"tx":["The latest iteration of the renowned S-Series ultrasound machine by FujiFilm SonoSite marks significant advancements in technology and user experience. The SII introduces a user-friendly touch screen, enhancing the interaction with images. Customizable physical touchpoints have been incorporated to streamline access to commonly used features in a contextualized manner. Engineered for deployment in challenging environments, the design achieves a harmonious blend of robust performance and contemporary minimalism, ensuring an efficient, intuitive and reliable user experience.","A video outlining future challenges and opportunities for SonoSite was created to generate momentum for further projects."],"fm":["https://vimeo.com/908256504"],"g":[[1200,800],[1200,800],[1200,530],[1200,530],[1200,530],[1200,530],[1200,549],[1200,530],[1200,530],[1200,530],[1200,671]],"lock":0,"tg":["medical","devices"]},{"id":"benesol","cv":"home/06","cd":[1200,686],"t":"Solius Phototherapy","c":"Benesol","r":"Design Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Benesol, a Seattle-based healthcare technology startup, specializes in the development of medical light therapy solutions, with a focus on the wavelengths of sunlight essential for promoting healthy living. Their technology emulates the sun's action spectrum, facilitating the production of Vitamin D and other beneficial compounds to stimulate the body's natural healing processes while minimizing sun exposure risks.","The Solius Phototherapy Pod was designed to offer users 5 to 10 minute sessions immersed in a carefully calibrated narrow spectrum of UV light. This exposure triggers the body's natural generation of Vitamin D. The booth was conceived to provide a welcoming and intuitive experience, and we meticulously developed every touchpoint of the user journey. This included rapidly crafting the brand identity, designing the booth itself, and creating the screen-based UX and UI elements.","The experience was piloted at various locations in the US and Canada."],"fm":[],"g":[[1200,686],[1200,686],[1200,725],[1200,725],[1200,725],[1200,366],[1200,568],[1200,675],[1200,675],[1200,942],[938,916],[1015,315],[1080,810],[1100,733],[1000,667],[1100,733],[630,420],[1152,768],[1100,733],[1200,678]],"lock":0,"tg":["medical","wellness","brand"]},{"id":"sc-johnson","cv":"home/07","cd":[1200,565],"t":"Glade Scented Luminaries","c":"SC Johnson","r":"Design Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["In-depth user research culminated in the development of a simple, delightful and safe innovation. Pop-up scented paper luminaries present a playful alternative to traditional candles, opening up a novel product opportunity for SC Johnson's Glade brand."],"fm":["https://vimeo.com/888867969"],"g":[[1200,565],[1200,692],[1200,673],[1200,2099],[1200,697],[1200,578],[1200,544],[1200,533],[1200,686]],"lock":0,"tg":["consumer"]},{"id":"scj-snacks","cv":"home/09","cd":[1200,797],"t":"Ziploc SnacPods","c":"SC Johnson","r":"Design Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Parents want their kids to eat healthily, but this is hard to do when they are on the go. They believe sending food from home is healthier than food at school or prepackaged; however, current products for packing foods aren't designed for a mobile lifestyle.","SnacPods was an innovation initiative for Ziploc, aimed at inspiring parents to incorporate a broader range of healthier food options into their children's meals. The goal was to ensure that these nutritious snacks were not only protected but also easy to carry and readily accessible, giving parents the means to provide sustained fuel for their kids throughout the day."],"fm":[],"g":[[1200,797],[500,333],[1200,710],[1200,697],[1200,676],[1200,853],[1200,972],[1200,676],[1200,652],[1200,524],[1200,774]],"lock":0,"tg":["consumer"]},{"id":"crown","cv":"home/08","cd":[851,553],"t":"Lift Trucks UX Design Strategy","c":"Crown","r":"Design Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["This project for the world's leading lift truck brand sought to establish a comprehensive brand and UX strategy, effectively communicating the value of a connected product ecosystem across diverse stakeholders. Our approach involved crafting tailored touchpoints that resonated with a spectrum of end users, from the boardroom to the warehouse floor. The effort resulted in a robust design system, strategically positioned to support future growth for the company."],"fm":[],"g":[[851,553],[1200,600],[1200,600],[1200,639],[1200,600],[1200,600],[1200,600],[1200,600],[1200,837],[1200,1147]],"lock":0,"tg":["strategy","digital"]},{"id":"kapow","cv":"home/12","cd":[1200,675],"t":"Kapow! Comics for the Digital Era","c":"Microsoft","r":"Design Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Kapow! emerged as a groundbreaking content platform tailored for graphic novel creators and readers. In its development, we conducted extensive research, engaging with writers, artists, publishers, distributors and readers to discern the best ways to use digital technology to enhance the graphic novel medium. The outcome was a comprehensive strategy and vision that brought the concept to life and presented an innovative approach to the intersection of digital technology and graphic storytelling."],"fm":["https://vimeo.com/325215678","https://vimeo.com/869342461"],"g":[[1200,675],[1200,701],[1080,675],[1200,720],[1200,674],[1200,1384],[1200,720],[1080,675],[1080,675],[1080,675],[1080,675]],"lock":0,"tg":["digital","strategy"]},{"id":"directv-1","cv":"home/13","cd":[1200,960],"t":"Project Spring","c":"DIRECTV","r":"Design Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["“I just want to watch TV!” This exclamation resonated with many people grappling with the challenge of navigating streaming services to find the best shows in the early 2010s. Project Spring marked DIRECTV's initial venture into over-the-top (OTT) content streaming. Collaborating closely with the DIRECTV team, we developed a strategic approach to deliver this service to both existing and new customers.","The end result showcased a novel way for viewers to continue watching shows while effortlessly exploring alternative options, something that existing services could not offer at the time. We also explored the design of simple and intuitive remote control concepts, recognizing them as key touchpoints in the overall user experience."],"fm":[],"g":[[1200,960],[1200,561],[1200,561],[1200,561],[1200,744]],"lock":0,"tg":["digital"]},{"id":"projectb3","cv":"home/29","cd":[1200,674],"t":"B3: Out of the Box Connectivity","c":"Microsoft Pioneer Studios","r":"Creative Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":[],"fm":["https://vimeo.com/889309585"],"g":[[1200,674],[1200,573],[1200,573],[1200,573],[1200,573],[1200,573],[1200,573]],"lock":0,"tg":["digital","strategy"]},{"id":"project-10","cv":"home/31","cd":[1200,538],"t":"Project 10: The Future of TV","c":"Microsoft Xbox","r":"","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["As streaming services began to gain prominence, the Xbox division sought to investigate the best ways to use technology to broaden the potential offerings of television."],"fm":["https://vimeo.com/889566101","https://vimeo.com/889328524","https://vimeo.com/889322424","https://vimeo.com/889322396"],"g":[[1200,538],[1200,679],[1200,675],[1080,608],[1080,608],[1080,557],[1200,675],[1200,675],[1200,675],[1200,675],[1200,675]],"lock":0,"tg":["digital","strategy"]},{"id":"pioneer-studios-2","cv":"home/15","cd":[1200,750],"t":"Pioneer Studios Brand Identity","c":"Microsoft Pioneer Studios","r":"Design Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Pioneer Studios brand identity developed in partnership with Turnstyle Studios."],"fm":[],"g":[[1200,750],[670,465],[670,538],[670,488]],"lock":0,"tg":["brand"]},{"id":"campfire","cv":"home/20","cd":[1008,576],"t":"Campfire","c":"Campfire","r":"Co-founder and Creative Director","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Bring your stories to life.","As a co-founder and Creative Director of Campfire, I spearheaded an initiative aimed at reshaping the landscape of language, learning and play. Campfire emerged as a groundbreaking content format, enabling authors and publishers to enhance their stories, games and toys with immersive audio/visual experiences, accessible through an app via speakers and smart lights. Through an intuitive online tool, creators were given the means to enhance their content with dynamic lighting, music and sound effects.","I played a central role in defining the end-to-end user experience for both customers and creators, as well as establishing brand identity, look and feel, and UX/UI design and testing."],"fm":[],"g":[[1008,576],[1200,486],[1200,550],[1008,576],[1200,686],[1200,675],[1200,675],[1200,675],[1200,675],[1200,675],[1200,675],[1008,576],[1008,576]],"lock":0,"tg":["digital","brand"]},{"id":"fiftythree","cv":"home/21","cd":[1200,915],"t":"Pencil Retail Fixtures","c":"53","r":"","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["When 53 ventured into brick-and-mortar retail, they sought a straightforward and cost-effective means of conveying the Pencil + Paper experience to customers. This involved showcasing the capabilities of their immersive sketching app and stylus.","The outcome was an interactive in-store demo unit designed for Best Buy. Trade downs, end-cap units and a corrugate shipper were created to expand the reach of the product and enhance the retail experience, allowing customers to engage with the product in a tangible and interactive way."],"fm":["https://vimeo.com/889570000"],"g":[[1200,915],[1200,686],[1200,686],[1200,618],[864,433],[1200,896],[1200,686],[1200,686],[1200,675],[1200,686]],"lock":0,"tg":["retail"]},{"id":"wrench","cv":"home/22","cd":[1200,686],"t":"Wrench","c":"Wrench","r":"","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Mobile mechanics at your door.","In partnership with Haystack Studios we developed a brand strategy, identity, messaging and website for Wrench, a mobile mechanic service founded in Seattle."],"fm":[],"g":[[1200,686],[1008,576],[1008,576],[1008,576],[1200,690],[1008,576],[1200,841],[1200,400],[1008,576],[1200,675],[1200,1791],[1200,684],[1200,686]],"lock":0,"tg":["brand"]},{"id":"new-project-1","cv":"home/23","cd":[1200,686],"t":"Jump Canon Brand Identity","c":"Jump Canon","r":"","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Brand identity for a Bay Area VC firm."],"fm":[],"g":[[1200,686],[1200,651],[1200,686],[1200,686]],"lock":0,"tg":["brand"]},{"id":"karma-bliss-1","cv":"home/16","cd":[1200,902],"t":"OM Meditation Seat","c":"Karma Bliss","r":"Designer","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Wellness and spirituality entrepreneur Devi Brown entrusted me with the design of the OM Meditation Seat. Her vision was to make the seat more accessible for everyday users, affectionately referred to as “Lazy Meditators.” The goal was to create a product that users would feel proud to display in their homes. This led to a simple two-part bent plywood solution, complemented by a comfortable foam cushion. The design prioritized user comfort and also considered cost-effectiveness for shipping and easy assembly."],"fm":[],"g":[[1200,902],[1200,940],[1200,813],[1200,927],[1200,921],[1200,800],[1200,1404]],"lock":0,"tg":["wellness","consumer"]},{"id":"amesco","cv":"home/26","cd":[1200,641],"t":"Educational Seating Strategy","c":"American Seating (AMESCO)","r":"","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["When American Seating (AMESCO) sought to fortify its standing as a market leader in the industry, they engaged us to formulate a forward-looking strategy. Recognizing the dynamic nature of the education sector, the emphasis was placed on evolving pedagogies and approaches. This initiative resulted in comprehensive design principles and a series of product territories, keeping American Seating at the forefront of innovation as education changes."],"fm":[],"g":[[1200,641],[1200,945],[1200,686],[1200,699],[1200,686],[1200,686]],"lock":0,"tg":["strategy"]},{"id":"excelsior","cv":"home/27","cd":[1200,675],"t":"Excelsior","c":"Confidential","r":"","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":[],"fm":[],"g":[],"lock":1,"tg":[]},{"id":"new-project-2","cv":"home/14","cd":[1200,927],"t":"The Paperclip Lamp","c":"With Benoit Collette","r":"Designer","y":2008,"est":0,"aw":"Spark Design Award Bronze, 2008","e":"cli","f":0,"tx":["Good design often involves creating simple objects and experiences that bring delight to people. The paperclip serves as an excellent example of this principle. Its simplicity makes it universally understandable, and people can easily relate to it. Many have found themselves idly twisting or playing with a paperclip while waiting by the office printer. The cleverness lies in taking this everyday inspiration and transforming it into something that, when people encounter it, prompts a smile and an appreciative “ahhh, that's clever” moment.","Designed and developed in partnership with Benoit Collette."],"fm":[],"g":[[1200,927],[1200,860],[1200,662],[1200,1179],[1200,927],[575,575]],"lock":0,"tg":["consumer"]},{"id":"intel","cv":"home/24","cd":[1200,686],"t":"All-In-One PC","c":"Intel","r":"","y":2008,"est":1,"aw":"","e":"cli","f":0,"tx":["Originating as a collaborative effort between Intel and Microsoft, this desktop PC was conceived with a dual emphasis on simplicity and beauty, both internally and externally. Its sleek and minimal exterior design gave way to an interior that celebrated cutting-edge technology. To maintain an uncluttered exterior, the front glass over the display incorporated NXT speaker technology.","Subsequently showcased at CES, the reference design garnered attention for its simplicity and elegance, eventually being licensed by Gateway and evolving into the product known as the Gateway One."],"fm":[],"g":[[1200,686],[1200,776],[1200,686],[1200,1540],[1200,816],[1200,900],[1200,900],[720,932],[1200,900]],"lock":0,"tg":["devices"]},{"id":"samsung","cv":"home/04","cd":[1200,686],"t":"Portable Digital Projector","c":"Samsung","r":"Lead Designer","y":2006,"est":0,"aw":"iF Award and IDEA Bronze, 2006","e":"cli","f":0,"tx":["Designed for the road warrior, this compact and highly functional projector is meticulously crafted for on-the-go presentations and meetings. The integrated fold-out stand serves the dual purpose of safeguarding the lens, speakers and interaction points whilst enhancing portability. A pop-out Bluetooth-connected stylus facilitates note-taking during meetings. Recognized for its innovative yet simple and iconic design, this concept garnered multiple prestigious awards, including iF, Red Dot and IDEA."],"fm":[],"g":[[1200,686],[1200,665],[1200,686],[1200,721],[1200,686],[1200,1199],[1200,1199],[1200,1199],[1200,1444],[1200,645]],"lock":0,"tg":["devices"]},{"id":"braun-2","cv":"home/05","cd":[1200,860],"t":"Cruzer","c":"Braun","r":"Designer","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["The Cruzer III, an electric shaver purposefully designed for a younger audience, marked a pioneering creation for Braun, establishing an entirely new product category. Extensive research, including ethnography conducted in Japan, the world's largest market for electric shavers, played a pivotal role in shaping the design. The result is a solution that caters to the functional needs of the target demographic and also resonates aesthetically with a new generation of users."],"fm":[],"g":[[1200,860],[1200,840],[600,596],[1200,798],[1027,1047]],"lock":0,"tg":["consumer"]},{"id":"precor-1","cv":"home/10","cd":[1200,686],"t":"Fitness Equipment UX","c":"Precor","r":"Designer","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["This hardware UX-focused project prioritized immediacy, intuitiveness and reliability, aiming to deliver a cohesive experience for gym goers. Drawing inspiration from familiar and well-understood interaction paradigms found in devices used daily, the final solution was integrated across a range of Precor equipment. Its success was underscored by multiple industry design awards."],"fm":[],"g":[[1200,686],[1200,927],[1200,927],[1200,830],[1200,598],[1200,798],[1116,1399],[1200,517]],"lock":0,"tg":["wellness","devices"]},{"id":"reebok-deck-fitness","cv":"home/11","cd":[1024,768],"t":"Reebok Deck","c":"Reebok","r":"Designer","y":null,"est":0,"aw":"","e":"cli","f":0,"tx":["Initially developed for the startup Progressive Sports Technologies Limited (PSTL), I played a pivotal role in crafting an experience that led to a license agreement with Reebok. Beyond defining the overall look and feel, my responsibilities included establishing the product's name and identity and creating a compelling video experience demo that played a crucial role in successfully selling the idea.","Over 20 years later the product and brand are still sold and used around the world."],"fm":["https://www.youtube.com/watch?v=jX0ELJN1QI0"],"g":[[1023,442],[1023,576],[1200,458],[1200,1200],[1092,1032],[1092,1032],[1000,562]],"lock":0,"tg":["wellness","brand"]},{"id":"the-duck","cv":"other/00","cd":[1200,834],"t":"Vacuum Wine Decanter","c":"The Duck In The Mist","r":"Design Director","y":null,"est":0,"aw":"","e":"oth","f":0,"tx":["The Duck In The Mist is a startup focused on delivering an elevated mobile wine decanting experience. I worked with the co-founders and engineering partners to develop an iconic and easy-to-use vessel that delivers delicious wine wherever you are."],"fm":[],"g":[[1200,834],[995,608],[1080,1521],[1200,402],[1200,402],[1080,608],[1080,608],[1080,608],[1080,608],[1080,608],[1080,608],[1080,608],[1200,776],[1200,636]],"lock":0,"tg":["consumer"]},{"id":"bird-truck","cv":"other/01","cd":[1181,1179],"t":"Bird Truck","c":"Hack for Awesome","r":"","y":null,"est":0,"aw":"","e":"oth","f":0,"tx":["A food truck for the birds!","We created a food truck for birds during the Awesome Foundation's serendipity-themed Hack for Awesome. Aiming to stoke unexpected, punny joy for people and fowl alike, we created a microwave-sized truck prototype out of cardboard, filled it with tasty treats, and set the truck up at Green Lake. We also set up a basic website with a free downloadable template so people can create their own bird trucks."],"fm":[],"g":[[1200,578],[1200,449],[1174,1182],[1190,1192],[1192,1192],[1192,1192],[1174,1182],[1174,1182],[1195,1184],[1184,1183],[1187,1195]],"lock":0,"tg":[]},{"id":"new-project-4","cv":"other/02","cd":[1184,1074],"t":"Hand Held Devices","c":"Various","r":"","y":null,"est":0,"aw":"","e":"oth","f":0,"tx":[],"fm":[],"g":[[1200,526],[1180,1095],[1200,1417],[1190,1190]],"lock":0,"tg":["devices"]},{"id":"zune-accessories","cv":"other/03","cd":[1080,810],"t":"Zune Accessories","c":"Microsoft","r":"","y":null,"est":0,"aw":"","e":"oth","f":0,"tx":[],"fm":[],"g":[[1080,810],[1080,810],[1080,810],[1080,810],[1080,810]],"lock":0,"tg":["devices","consumer"]},{"id":"zune-accessories-1","cv":"other/04","cd":[1200,776],"t":"Zune Gen 2 Customization","c":"Microsoft","r":"Designer","y":2007,"est":1,"aw":"","e":"oth","f":0,"tx":[],"fm":[],"g":[[1200,776],[1200,3036],[1200,739],[1200,987]],"lock":0,"tg":["devices"]},{"id":"panasonic-pmp","cv":"other/05","cd":[1200,658],"t":"Panasonic PMP","c":"Panasonic","r":"","y":null,"est":0,"aw":"","e":"oth","f":0,"tx":[],"fm":[],"g":[[1200,658],[1200,534],[1200,541],[1200,541],[1200,712],[1200,720]],"lock":0,"tg":["devices"]}];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const img=(src,alt,d,cls)=>`<div class="ph rv ${cls||''}" data-k="${src}" style="aspect-ratio:${d[0]}/${d[1]}"><img src="img/${src}.jpg" alt="${esc(alt)}" loading="lazy"></div>`;
+const cover=(p,r)=>`<div class="ph rv${p.lock?' locked':''}" data-k="c-${p.id}${r?'-p':''}" style="aspect-ratio:${r||p.cd[0]+'/'+p.cd[1]}">${p.lock?'<span class="lock">Confidential</span>':''}<img src="img/${p.cv}.jpg" alt="${esc(p.lock?'Blurred preview of a confidential project':p.c+' '+p.t)}" loading="lazy"></div>`;
+const card=(p,r)=>`<a class="card" href="#p-${p.id}">${cover(p,r)}<p>${esc(p.t)}<br><span class="g">${esc(p.c)}</span></p></a>`;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const VT=f=>document.startViewTransition&&!RM?document.startViewTransition(f):f();
+const seen=new Set();
+const io=new IntersectionObserver(es=>{let i=0;es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.style.setProperty('--d',(i++*90)+'ms');el.classList.add('in');seen.add(el.dataset.k);io.unobserve(el)})},{rootMargin:'0px 0px -6% 0px'});
+function watch(root){root.querySelectorAll('.rv:not(.in),.rt:not(.in)').forEach(el=>{if(seen.has(el.dataset.k))el.classList.add('in','now');else io.observe(el)})}
+const FEAT=P.filter(p=>p.f).sort((a,b)=>a.f-b.f);
+let tab='time',era='all',old=false;
+const yr=p=>p.y?(p.est?'c. ':'')+p.y:'<span class="g">&mdash;</span>';
+function timeline(){
+  const L=P.filter(p=>era==='all'||p.tg.includes(era)),d=L.filter(p=>p.y).sort((a,b)=>b.y-a.y),u=L.filter(p=>!p.y);
+  return '<div class="tl" id="tl"><section>'+[...d,...u].map(p=>`<a class="row rt" data-k="r-${p.id}" href="#p-${p.id}" data-img="${p.lock?'':p.cv}"><span class="y">${yr(p)}</span><span class="t">${esc(p.t)}</span><span class="c">${esc(p.c)}</span><span class="r">${esc(p.r||'')}</span></a>`).join('')+'</section></div>';
+}
+function works(){
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tab));
+  const f=[['all','All'],...Object.entries(CATS)].map(([k,v])=>`<button data-e="${k}" aria-pressed="${era===k}">${v} <span class="n">${k==='all'?P.length:P.filter(p=>p.tg.includes(k)).length}</span></button>`).join('');
+  $('#flt').innerHTML=f;
+  $('#out').innerHTML=tab==='time'?timeline():`<div class="grid">${P.filter(p=>era==='all'||p.e===era).map(p=>card(p)).join('')}</div>`;
+  watch($('#out'));
+}
+$('#pins').innerHTML=FEAT.slice(0,3).map(p=>card(p,'1/1')).join('');watch($('#pins'));
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.t!==tab)VT(()=>{tab=b.dataset.t;works()})};
+$('#flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;VT(()=>{if(b.dataset.e)era=b.dataset.e;if(b.dataset.o)old=b.dataset.o==='1';works()})};
+const peek=$('#peek');
+$('#out').addEventListener('mouseover',e=>{const r=e.target.closest('.row');if(r&&r.dataset.img){peek.src='img/'+r.dataset.img+'.jpg';peek.classList.add('on')}else peek.classList.remove('on')});
+$('#out').addEventListener('mouseleave',()=>peek.classList.remove('on'));
+let px=0,py=0,tx=0,ty=0;
+addEventListener('mousemove',e=>{tx=Math.min(e.clientX+24,innerWidth-320);ty=Math.min(e.clientY+16,innerHeight-peek.offsetHeight-16);if(!peek.classList.contains('on')){px=tx;py=ty}});
+(function glide(){px+=(tx-px)*(RM?1:.16);py+=(ty-py)*(RM?1:.16);peek.style.transform=`translate(${px}px,${py}px)`;requestAnimationFrame(glide)})();
+works();
+
+function project(p){
+  const i=P.indexOf(p),n=P[(i+1)%P.length];
+  const head=`<a class="back" href="#work">&larr; All work</a><h1>${esc(p.t)}</h1>`;
+  const next=`<a class="next" href="#p-${n.id}"><span class="g">Next</span><strong>${esc(n.t)}</strong></a>`;
+  if(p.lock){
+    $('#pj').innerHTML=head+`<div class="wall">
+      <p>This project is confidential. Tell David who you are and he'll send you a password to view it.</p>
+      <form id="rform" novalidate>
+        <label for="r-name">Your name<input id="r-name" autocomplete="name"></label>
+        <label for="r-co">Company<input id="r-co" autocomplete="organization"></label>
+        <label for="r-email">Email<input id="r-email" type="email" autocomplete="email"></label>
+        <button class="btn">Request access</button>
+        <p class="msg" id="r-msg" hidden>This draft can't send requests yet. The form gets connected to David's email when the site goes live.</p>
+      </form>
+      <p class="or">Already have a password?</p>
+      <form id="pform" novalidate>
+        <label for="p-pass">Password<input id="p-pass" type="password" autocomplete="off"></label>
+        <button class="btn">View project</button>
+        <p class="msg" id="p-msg" hidden>Password checking is switched on when the site goes live. No confidential work is in this draft.</p>
+      </form></div>`+next;
+    $('#rform').onsubmit=e=>{e.preventDefault();$('#r-msg').hidden=false};
+    $('#pform').onsubmit=e=>{e.preventDefault();$('#p-msg').hidden=false};
+    return;
+  }
+  const facts=[['Client',p.c],['Role',p.r],['Year',p.y],['Recognition',p.aw]].filter(f=>f[1]).map(f=>`<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join('');
+  const copy=p.tx.length?p.tx.map(t=>`<p>${esc(t)}</p>`).join(''):`<p class="todo">No write-up on David's current site for this one. A few lines on the brief, his role and the result would go here.</p>`;
+  const films=p.fm.length?`<div class="films">${p.fm.map((u,k)=>`<a href="${u}" target="_blank" rel="noopener">Watch the film${p.fm.length>1?' '+(k+1):''} &nearr;</a>`).join('')}</div>`:'';
+  const lead=p.g.length?img(p.id+'/00',p.c+' '+p.t,p.g[0],'w'):'';
+  const rest=p.g.slice(1).map((d,k)=>img(p.id+'/'+String(k+1).padStart(2,'0'),p.t+', image '+(k+2),d,d[0]/d[1]>=1.9?'w':'')).join('');
+  $('#pj').innerHTML=head+`<div class="gal" style="padding-bottom:0">${lead}</div><dl class="facts">${facts}</dl><div class="copy">${copy}</div>${films}<div class="gal">${rest}</div>`+next;
+}
+
+const VIEWS=['work','about','now','contact'];
+const nm=$('.name');
+function shrink(){
+  if(RM||$('#v-work').hidden)return;
+  const F=parseFloat(getComputedStyle(nm).fontSize),T0=$('#v-work').getBoundingClientRect().top+scrollY+parseFloat(getComputedStyle(nm).marginTop);
+  const k=Math.min(1,Math.max(0,scrollY/Math.max(1,T0-16)));
+  nm.style.setProperty('--k',k);nm.style.setProperty('--s',1+(15/F-1)*k);
+}
+let tick=0;addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(()=>{tick=0;shrink()})}},{passive:true});
+addEventListener('resize',shrink);
+let curV=null,curP=null,workY=0,clicked=null;
+document.addEventListener('click',e=>{const a=e.target.closest('#v-work a.card');clicked=a?a.querySelector('.ph'):clicked},true);
+const coverFor=id=>clicked&&clicked.isConnected&&clicked.closest('a').getAttribute('href')==='#p-'+id?clicked:document.querySelector(`#v-work a.card[href="#p-${id}"] .ph`);
+function route(){
+  const h=location.hash.slice(1)||'work';
+  const p=h.startsWith('p-')&&P.find(x=>'p-'+x.id===h);
+  const v=p?'project':VIEWS.includes(h)?h:'work';
+  const from=curV,leaving=curP;
+  if(from==='work'&&v!=='work')workY=scrollY;
+  document.querySelectorAll('.vt').forEach(e=>e.classList.remove('vt'));
+  if(p&&from==='work'){const c=coverFor(p.id);if(c)c.classList.add('vt')}
+  if(from==='project'){const l=$('#pj .gal .ph');if(l)l.classList.add('vt')}
+  curV=v;curP=p?p.id:null;
+  const apply=async()=>{
+    if(h==='timeline'&&tab!=='time'){tab='time';works()}
+    if(p)project(p);
+    document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);
+    document.querySelectorAll('nav a').forEach(a=>{const on=a.getAttribute('href')==='#'+(p?'work':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+    document.body.classList.toggle('at-work',v==='work');
+    document.querySelectorAll('.vt').forEach(e=>e.classList.remove('vt'));
+    window.scrollTo(0,v==='work'&&from&&from!=='work'?workY:0);
+    shrink();
+    let hero=p?$('#pj .gal .ph'):(v==='work'&&from==='project'&&leaving)?coverFor(leaving):null;
+    if(hero&&from){hero.classList.add('vt','in','now');const im=hero.querySelector('img');if(im){im.loading='eager';try{await Promise.race([im.decode(),new Promise(r=>setTimeout(r,450))])}catch(e){}}}
+    watch(document);
+  };
+  from?VT(apply):apply();
+}
+addEventListener('hashchange',route);route();
+$('#cform').onsubmit=e=>{e.preventDefault();$('#c-msg').hidden=false};
+</script>
+</body>
+</html>
