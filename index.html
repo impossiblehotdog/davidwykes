@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>David Wykes portfolio</title>
-<meta name="claude:search" content="Draft portfolio website for a design leader, filled with the projects, pictures and text from his current site. A minimal black-on-white layout with lots of white space, an oversized name that shrinks into the header as you scroll, pictures that reveal as they scroll into view, a cover that grows into each project page, three pinned featured projects, and a Projects timeline listing all the work newest first, with the client on each line, filters by sector such as coffee, medical, fitness and retail, and a hover preview. Each project opens a page with role, client, awards, write-up and image gallery. Also has About, Now and Contact pages and a request-access wall for one confidential project.">
+<meta name="claude:search" content="Portfolio website for a design leader and industrial designer. A minimal black-on-white layout with lots of white space, an oversized name that shrinks into the header as you scroll, a square headshot beside three featured projects, and a Projects list running newest first with filters for products, equipment, fixtures, furniture, spaces and strategy. Each project opens a page with role, client, awards, write-up and image gallery; About and Contact pages too.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -35,7 +35,7 @@ footer.note{font-size:12px;color:var(--mute);padding-top:24px;padding-bottom:40p
 
 <header><div class="wrap">
   <a class="home" href="#work">David Wykes</a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#now">Now</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main>
@@ -156,10 +156,11 @@ textarea{min-height:84px;resize:vertical}
 <style>
 .page{padding-top:clamp(24px,5vw,72px);padding-bottom:120px}
 .page h1{font-size:clamp(48px,12vw,190px);letter-spacing:-.05em;margin:0 0 .35em -.035em}
+#v-about .two{padding-top:clamp(16px,4vw,56px)}
 .two{display:grid;gap:32px}
 @media(min-width:900px){.two{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px}}
 .prose{display:grid;gap:.8em;max-width:34em;font-size:clamp(18px,1.9vw,26px);line-height:1.15;letter-spacing:-.02em}
-.prose .note{font-size:13px;letter-spacing:0;line-height:1.3;color:var(--mute)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .list{display:grid;gap:18px;margin-top:40px;max-width:640px}
 .list>div{display:grid;grid-template-columns:76px 1fr;gap:8px}
 .list a{border-bottom:1px solid var(--line)}.list a:hover{border-color:var(--ink)}
@@ -167,7 +168,7 @@ textarea{min-height:84px;resize:vertical}
 .aw b{font-weight:500;color:var(--mute);margin-right:10px;font-variant-numeric:tabular-nums}
 </style>
 <div class="wrap page">
-  <h1>Hello, I'm David.</h1>
+  <h1 class="sr">About David Wykes</h1>
   <div class="two">
     <div class="ph" style="aspect-ratio:3/4;align-self:start;max-width:520px"><img src="img/about/00.jpg" alt="Black and white portrait of David Wykes, smiling, in glasses and a dark overshirt"></div>
     <div>
@@ -176,7 +177,6 @@ textarea{min-height:84px;resize:vertical}
         <p>My roots are in industrial design. I studied it at Northumbria University, and I've spent my career designing physical products, from espresso machines and ultrasound systems to projectors, shavers and furniture, as well as leading the teams that make them.</p>
         <p>I care about work that is inventive, good to look at and carefully thought through, and I find the process as interesting as the result. I like solving problems with other people.</p>
         <p>Next, I'd like to lead design at a company that makes high-quality things built to last.</p>
-        <p class="note">First paragraph is from David's current site. The rest is drafted for him to edit.</p>
       </div>
       <div class="list">
         <div><span class="g">Clients</span><span>Starbucks, Hewlett Packard, Samsung, Braun, SC Johnson (Glade and Ziploc), Microsoft, Intel, AMESCO, Boeing, FujiFilm SonoSite, DIRECTV, 53, Benesol</span></div>
@@ -186,6 +186,7 @@ textarea{min-height:84px;resize:vertical}
           <li><b>2020</b>IDEA Bronze and Core77 Notable, Starbucks IVY Pour Over</li>
           <li><b>2016</b>IDEA Silver, FujiFilm SonoSite SII Ultrasound Machine</li>
           <li><b>2008</b>Spark Design Award Bronze, Paperclip Lamp</li>
+          <li><b>2008</b>iF Award, HP TouchSmart PC</li>
           <li><b>2007</b>Chicago Athenaeum Good Design Award, HP TouchSmart PC</li>
           <li><b>2006</b>iF Award and IDEA Bronze, Samsung Portable Digital Projector</li>
         </ul></div>
@@ -193,27 +194,6 @@ textarea{min-height:84px;resize:vertical}
         <div><span class="g">CV</span><span>Available on request. <a href="#contact">Get in touch</a></span></div>
       </div>
     </div>
-  </div>
-</div>
-</section>
-
-<!-- NOW -->
-<section id="v-now" class="view" hidden>
-<style>
-.posts{display:grid;gap:28px 8px}
-@media(min-width:900px){.posts{grid-template-columns:repeat(3,1fr)}}
-.post .ph{aspect-ratio:4/3;display:grid;place-items:center;color:var(--mute)}
-.post h2{font-size:28px;letter-spacing:-.03em;line-height:1;margin:8px 0 6px}
-.post p{color:var(--soft);max-width:30em}
-.lede{max-width:30em;font-size:clamp(18px,1.9vw,26px);line-height:1.15;letter-spacing:-.02em;margin:0 0 40px}
-</style>
-<div class="wrap page">
-  <h1>Now</h1>
-  <p class="lede">Short notes on what I'm working on and what I find interesting in design at the moment.</p>
-  <div class="posts">
-    <article class="post"><div class="ph">Sample post</div><h2>Trifle</h2><p>A place for Trifle: what it is, why David is making it and how it's going.</p></article>
-    <article class="post"><div class="ph">Sample post</div><h2>Something well made</h2><p>An object, space or brand David admires, with a few lines on why it works.</p></article>
-    <article class="post"><div class="ph">Sample post</div><h2>A view on design today</h2><p>A short opinion piece. These show employers how David thinks, which a finished project can't.</p></article>
   </div>
 </div>
 </section>
@@ -236,18 +216,18 @@ textarea{min-height:84px;resize:vertical}
       <label for="c-email">Email<input id="c-email" type="email" autocomplete="email"></label>
       <label for="c-note">What would you like to talk about?<textarea id="c-note"></textarea></label>
       <button class="btn">Send message</button>
-      <p class="msg" id="c-msg" hidden>This draft can't send messages yet. The form gets connected to David's email when the site goes live.</p>
+      <p class="msg" id="c-msg" hidden>Thanks. This form isn't connected yet, so please email dhwykes@gmail.com directly.</p>
     </form>
   </div>
 </div>
 </section>
 </main>
-<footer class="wrap note">Draft. Pictures and project text come from davidwykes.com. Featured picks, most years and the Now page still need David.</footer>
+
 
 <script src="projects.js"></script>
 <script>
 const ERAS={sbx:'Starbucks',cli:'Clients and startups',oth:'Other'};
-const CATS={coffee:'Coffee',retail:'Retail',medical:'Medical',wellness:'Fitness and wellness',consumer:'Consumer products',devices:'Devices',digital:'Digital and TV',brand:'Brand identity',strategy:'Strategy'};
+const CATS={products:'Products',equipment:'Equipment',fixtures:'Fixtures',furniture:'Furniture',spaces:'Spaces',strategy:'Strategy'};
 const P=window.PROJECTS;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -296,27 +276,27 @@ function project(p){
         <label for="r-co">Company<input id="r-co" autocomplete="organization"></label>
         <label for="r-email">Email<input id="r-email" type="email" autocomplete="email"></label>
         <button class="btn">Request access</button>
-        <p class="msg" id="r-msg" hidden>This draft can't send requests yet. The form gets connected to David's email when the site goes live.</p>
+        <p class="msg" id="r-msg" hidden>Thanks. Requests aren't connected yet, so please email dhwykes@gmail.com to ask for access.</p>
       </form>
       <p class="or">Already have a password?</p>
       <form id="pform" novalidate>
         <label for="p-pass">Password<input id="p-pass" type="password" autocomplete="off"></label>
         <button class="btn">View project</button>
-        <p class="msg" id="p-msg" hidden>Password checking is switched on when the site goes live. No confidential work is in this draft.</p>
+        <p class="msg" id="p-msg" hidden>Passwords aren't set up yet. Please email dhwykes@gmail.com for access.</p>
       </form></div>`+next;
     $('#rform').onsubmit=e=>{e.preventDefault();$('#r-msg').hidden=false};
     $('#pform').onsubmit=e=>{e.preventDefault();$('#p-msg').hidden=false};
     return;
   }
   const facts=[['Client',p.c],['Role',p.r],['Year',p.y],['Recognition',p.aw]].filter(f=>f[1]).map(f=>`<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join('');
-  const copy=p.tx.length?p.tx.map(t=>`<p>${esc(t)}</p>`).join(''):`<p class="todo">No write-up on David's current site for this one. A few lines on the brief, his role and the result would go here.</p>`;
+  const copy=p.tx.length?p.tx.map(t=>`<p>${esc(t)}</p>`).join(''):'';
   const films=p.fm.length?`<div class="films">${p.fm.map((u,k)=>`<a href="${u}" target="_blank" rel="noopener">Watch the film${p.fm.length>1?' '+(k+1):''} &nearr;</a>`).join('')}</div>`:'';
   const lead=p.g.length?img(p.id+'/00',p.c+' '+p.t,p.g[0],'w'):'';
   const rest=p.g.slice(1).map((d,k)=>img(p.id+'/'+String(k+1).padStart(2,'0'),p.t+', image '+(k+2),d,d[0]/d[1]>=1.9?'w':'')).join('');
   $('#pj').innerHTML=head+`<div class="gal" style="padding-bottom:0">${lead}</div><dl class="facts">${facts}</dl><div class="copy">${copy}</div>${films}<div class="gal">${rest}</div>`+next;
 }
 
-const VIEWS=['work','about','now','contact'];
+const VIEWS=['work','about','contact'];
 const nm=$('.name');
 function shrink(){
   if(RM||$('#v-work').hidden)return;
