@@ -71,6 +71,20 @@ body.at-work header .home{visibility:hidden}
 .tabs button[aria-pressed="true"],.flt button[aria-pressed="true"],.tabs button:hover,.flt button:hover{color:var(--ink)}
 .flt{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:48px;min-height:18px}
 .flt .n{font-variant-numeric:tabular-nums;opacity:.6}
+.pitch{font-size:clamp(21px,2.1vw,30px);line-height:1.16;letter-spacing:-.022em;max-width:30em;padding-bottom:clamp(64px,8vw,112px)}
+.pitch p+p{margin-top:.8em}
+.pitch .g{display:block}
+.how{display:grid;gap:clamp(56px,7vw,96px);padding-bottom:clamp(80px,10vw,144px)}
+.how>section{display:grid;gap:14px;border-top:1px solid var(--line);padding-top:18px}
+@media(min-width:900px){.how>section{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}.how .strip{grid-column:1/-1}}
+.how h3{font-size:clamp(30px,3.2vw,46px);letter-spacing:-.035em}
+.how .tx{display:grid;gap:.8em;max-width:32em;font-size:clamp(17px,1.5vw,20px);line-height:1.25;letter-spacing:-.012em}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:42%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px 0 0;padding:0 0 4px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;scroll-snap-align:start}
+.strip .ph{aspect-ratio:4/5}
+.strip figcaption{padding-top:8px;color:var(--mute)}
+@media(min-width:900px){.strip{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;overflow:visible;margin:22px 0 0;padding:0}}
 .pin{padding-bottom:clamp(72px,9vw,128px)}
 .lbl{margin-bottom:14px}
 .pins{display:grid;grid-template-columns:1fr 1fr;gap:40px 20px;align-items:start}
@@ -101,12 +115,21 @@ body.at-work header .home{visibility:hidden}
   <h1 class="name">David Wykes</h1>
   <div class="cols">
     <div class="side">
-      <p class="g lbl" aria-hidden="true">Featured</p>
       <div class="ph rv" data-k="portrait"><img src="img/about/00.jpg" alt="Black and white portrait of David Wykes, smiling, in glasses and a dark overshirt"></div>
       <p>Award-winning industrial designer and design leader, most recently VP of Design at Starbucks. Looking for a VP or Chief Design Officer role at a company that makes well-made things that last.</p>
       <div class="links"><a href="mailto:dhwykes@gmail.com">dhwykes@gmail.com</a><a href="https://www.linkedin.com/in/david-wykes-0a0b4b2/">LinkedIn</a><a href="https://www.instagram.com/mrwykes/">Instagram</a></div>
     </div>
     <div>
+      <div class="pitch">
+        <p>I turn growth plans into things customers can see, feel and choose. I build teams that find the idea worth betting on, prototyping, testing and iterating until it's too compelling to say no to. I work with teams to define and develop the design systems and tools that let it scale, with partners across the business involved throughout. People champion ideas they helped make, and ideas with champions get built.</p>
+        <p class="g">How I work comes down to three things.</p>
+      </div>
+      <div class="how">
+        <section><h3>Creativity</h3><div class="tx"><p>I believe in starting wide: traveling, walking the streets, sitting where customers sit. Then we sketch, workshop and prototype until we find the core of an idea, and test it with the people who'll use it.</p><p>Exploration needs structure, so we ask hard questions early. Who is this for? What problem are we solving? What does the business need it to deliver? What does success look like? The answers shape the brief and our experience vision, and that vision tells us when to keep exploring and when we've found it.</p></div>
+          <div class="strip"><figure><div class="ph rv" data-k="h-cloud-bar/11"><img src="img/cloud-bar/11.jpg" alt="Photos from coffee shop research visits" loading="lazy"></div><figcaption>Research</figcaption></figure><figure><div class="ph rv" data-k="h-sc-johnson/01"><img src="img/sc-johnson/01.jpg" alt="Team workshop at a wall of sketches and notes" loading="lazy"></div><figcaption>Workshops</figcaption></figure><figure><div class="ph rv" data-k="h-precor-1/02"><img src="img/precor-1/02.jpg" alt="Page of product sketches for fitness equipment" loading="lazy"></div><figcaption>Sketches</figcaption></figure><figure><div class="ph rv" data-k="h-cloud-bar/08"><img src="img/cloud-bar/08.jpg" alt="Full-size cardboard prototypes of a coffee bar" loading="lazy"></div><figcaption>Prototypes</figcaption></figure><figure><div class="ph rv" data-k="h-draft-nitro/06"><img src="img/draft-nitro/06.jpg" alt="Rendering of a nitro coffee tap tower" loading="lazy"></div><figcaption>Renderings</figcaption></figure></div></section>
+        <section><h3>Culture</h3><div class="tx"><p>Designers do their best work when they feel safe being wrong. I build teams where people work and play together, with rituals that keep everyone connected and give each person room to contribute. Nothing makes me prouder than watching a designer shine.</p></div></section>
+        <section><h3>Collaboration</h3><div class="tx"><p>Design gets you partway. Engineering, operations, finance and the people closest to the customer get you the rest. I bring partners into the creative process early, so the strategy is as much theirs as ours. People champion ideas they helped make, and ideas with champions get built.</p></div></section>
+      </div>
       <div class="pin"><p class="g lbl">Featured</p><div class="pins" id="pins"></div></div>
       <h2 class="tabs">Projects</h2>
       <div class="flt" id="flt"></div>
