@@ -85,11 +85,21 @@ body.at-work header .home{visibility:hidden}
 .strip .ph{aspect-ratio:4/5}
 .strip figcaption{padding-top:8px;color:var(--mute)}
 @media(min-width:900px){.strip{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;overflow:visible;margin:22px 0 0;padding:0}}
+.cars{display:grid;grid-template-columns:1fr 1fr;gap:40px 20px;align-items:start}
+.cars>:first-child{grid-column:1/-1}
+@media(min-width:900px){.cars{grid-template-columns:repeat(6,minmax(0,1fr));gap:56px 32px}.cars>*{grid-column:span 2}.cars>:nth-child(-n+2){grid-column:span 3}}
+.car h3{font-size:clamp(22px,2.2vw,30px);letter-spacing:-.025em;margin-bottom:12px}
+.car .st{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;background:var(--tint);cursor:pointer;overflow:hidden}
+.car .st img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
+.car .st img.ct{object-fit:contain;background:#fff;padding:8%}
+.car .st img.on{opacity:1}
+.car .st .lock{z-index:2}
+.car .st img.lk{filter:blur(14px) saturate(.6);transform:scale(1.15)}
+.car .cap{display:flex;justify-content:space-between;gap:12px;padding-top:10px}
+.car .cap a:hover{color:var(--soft)}
+.car .n{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
 .pin{padding-bottom:clamp(72px,9vw,128px)}
 .lbl{margin-bottom:14px}
-.pins{display:grid;grid-template-columns:1fr 1fr;gap:40px 20px;align-items:start}
-.pins .card:first-child{grid-column:1/-1}
-@media(min-width:900px){.pins{grid-template-columns:repeat(3,1fr);gap:32px}.pins .card:first-child{grid-column:auto}}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px 20px;align-items:start}
 @media(min-width:900px){.grid{gap:96px 32px}}
 .card{display:block;min-width:0}
@@ -121,16 +131,16 @@ body.at-work header .home{visibility:hidden}
     </div>
     <div>
       <div class="pitch">
-        <p>I turn growth plans into things customers can see, feel and choose. I build teams that find the idea worth betting on, prototyping, testing and iterating until it's too compelling to say no to. I work with teams to define and develop the design systems and tools that let it scale, with partners across the business involved throughout. People champion ideas they helped make, and ideas with champions get built.</p>
+        <p>I turn a company's ambitions into things customers can see, feel and choose. I build and lead teams that find the idea worth betting on, prototyping, testing and iterating until it's too compelling to say no to. I work with teams to define and develop the design systems and tools that let it scale.</p>
         <p class="g">How I work comes down to three things.</p>
       </div>
       <div class="how">
-        <section><h3>Creativity</h3><div class="tx"><p>I believe in starting wide: traveling, walking the streets, sitting where customers sit. Then we sketch, workshop and prototype until we find the core of an idea, and test it with the people who'll use it.</p><p>Exploration needs structure, so we ask hard questions early. Who is this for? What problem are we solving? What does the business need it to deliver? What does success look like? The answers shape the brief and our experience vision, and that vision tells us when to keep exploring and when we've found it.</p></div>
+        <section><h3>Creativity</h3><div class="tx"><p>Good ideas start wide: traveling, walking the streets, spending time with users and customers. Workshops, sketches and prototypes follow, until the core of an idea emerges and can be tested with the people who'll use it.</p><p>Exploration needs structure, so the hard questions come early. Who is this for? What problem needs solving? What does the business need it to deliver? What does success look like? The answers shape the brief and the experience vision. That vision shows when to keep exploring and when the idea is ready.</p></div>
           <div class="strip"><figure><div class="ph rv" data-k="h-cloud-bar/11"><img src="img/cloud-bar/11.jpg" alt="Photos from coffee shop research visits" loading="lazy"></div><figcaption>Research</figcaption></figure><figure><div class="ph rv" data-k="h-sc-johnson/01"><img src="img/sc-johnson/01.jpg" alt="Team workshop at a wall of sketches and notes" loading="lazy"></div><figcaption>Workshops</figcaption></figure><figure><div class="ph rv" data-k="h-precor-1/02"><img src="img/precor-1/02.jpg" alt="Page of product sketches for fitness equipment" loading="lazy"></div><figcaption>Sketches</figcaption></figure><figure><div class="ph rv" data-k="h-cloud-bar/08"><img src="img/cloud-bar/08.jpg" alt="Full-size cardboard prototypes of a coffee bar" loading="lazy"></div><figcaption>Prototypes</figcaption></figure><figure><div class="ph rv" data-k="h-draft-nitro/06"><img src="img/draft-nitro/06.jpg" alt="Rendering of a nitro coffee tap tower" loading="lazy"></div><figcaption>Renderings</figcaption></figure></div></section>
-        <section><h3>Culture</h3><div class="tx"><p>Designers do their best work when they feel safe being wrong. I build teams where people work and play together, with rituals that keep everyone connected and give each person room to contribute. Nothing makes me prouder than watching a designer shine.</p></div></section>
-        <section><h3>Collaboration</h3><div class="tx"><p>Design gets you partway. Engineering, operations, finance and the people closest to the customer get you the rest. I bring partners into the creative process early, so the strategy is as much theirs as ours. People champion ideas they helped make, and ideas with champions get built.</p></div></section>
+        <section><h3>Culture</h3><div class="tx"><p>Designers do their best work when they feel safe being wrong. Strong teams work and play together, with rituals that keep everyone connected and give each person room to contribute. Confident designers take smarter risks, and smart risks are how businesses grow.</p></div></section>
+        <section><h3>Collaboration</h3><div class="tx"><p>Design gets you partway. Engineering, operations, finance and the people closest to the customer get you the rest. Bringing partners into the creative process early means the strategy belongs to everyone who has to deliver it. People champion ideas they helped make, and ideas with champions get built.</p></div></section>
       </div>
-      <div class="pin"><p class="g lbl">Featured</p><div class="pins" id="pins"></div></div>
+      <div class="pin"><p class="g lbl">Work samples</p><div class="cars" id="cars"></div></div>
       <h2 class="tabs">Projects</h2>
       <div class="flt" id="flt"></div>
       <div id="out"></div>
@@ -276,7 +286,16 @@ function works(){
   $('#out').innerHTML=tab==='time'?timeline():`<div class="grid">${P.filter(p=>era==='all'||p.e===era).map(p=>card(p)).join('')}</div>`;
   watch($('#out'));
 }
-$('#pins').innerHTML=FEAT.slice(0,3).map(p=>card(p,'1/1')).join('');watch($('#pins'));
+const S=window.SAMPLES||[],byId=Object.fromEntries(P.map(p=>[p.id,p]));
+$('#cars').innerHTML=S.map((g,gi)=>`<div class="car" data-g="${gi}"><h3>${esc(g.k)}</h3><button class="st" type="button" aria-label="${esc(g.k)} samples. Click to pause or play" aria-pressed="false">${g.s.map((x,j)=>{const p=byId[x.p];const src=x.i||p.cv;return `<img src="img/${src}.jpg" alt="${esc(p.lock?'Blurred preview of a confidential project':p.c+' '+p.t)}" class="${j?'':'on'} ${x.fit==='contain'?'ct':''} ${p.lock?'lk':''}" loading="${gi<2?'eager':'lazy'}">`}).join('')}</button><p class="cap"><a href="#p-${g.s[0].p}">${esc(byId[g.s[0].p].t)}</a><span class="n">1 / ${g.s.length}</span></p></div>`).join('');
+document.querySelectorAll('.car').forEach((el,gi)=>{
+  const g=S[gi],ims=el.querySelectorAll('.st img'),a=el.querySelector('.cap a'),n=el.querySelector('.n'),b=el.querySelector('.st');let i=0,paused=false;
+  const lock=document.createElement('span');lock.className='lock';lock.textContent='Confidential';b.prepend(lock);
+  const show=k=>{ims[i].classList.remove('on');i=(k+ims.length)%ims.length;ims[i].classList.add('on');const p=byId[g.s[i].p];a.href='#p-'+p.id;a.textContent=p.t;n.textContent=(i+1)+' / '+ims.length;lock.hidden=!p.lock};
+  show(0);
+  b.onclick=()=>{if(RM){show(i+1);return}paused=!paused;b.setAttribute('aria-pressed',paused);n.textContent=(paused?'Paused · ':'')+(i+1)+' / '+ims.length};
+  if(!RM)setTimeout(()=>setInterval(()=>{if(!paused&&!$('#v-work').hidden&&!document.hidden)show(i+1)},3200),gi*640);
+});
 document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.t!==tab)VT(()=>{tab=b.dataset.t;works()})};
 $('#flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;VT(()=>{if(b.dataset.e)era=b.dataset.e;if(b.dataset.o)old=b.dataset.o==='1';works()})};
 const peek=$('#peek');

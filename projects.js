@@ -49,3 +49,13 @@ window.PROJECTS = [
   {"id": "zune-accessories-1", "cv": "other/04", "cd": [1200, 776], "t": "Zune Gen 2 Customization", "c": "Microsoft", "r": "Associate Creative Director", "y": 2007, "est": 1, "aw": "", "e": "oth", "f": 0, "tx": [], "fm": [], "g": [[1200, 776], [1200, 3036], [1200, 739], [1200, 987]], "lock": 0, "tg": ["products"]},
   {"id": "panasonic-pmp", "cv": "other/05", "cd": [1200, 658], "t": "Panasonic PMP", "c": "Panasonic", "r": "Designer", "y": null, "est": 0, "aw": "", "e": "oth", "f": 0, "tx": [], "fm": [], "g": [[1200, 658], [1200, 534], [1200, 541], [1200, 541], [1200, 712], [1200, 720]], "lock": 0, "tg": ["products"]}
 ];
+
+// Work samples on the home page: one carousel per group, one picture per slide.
+// p = project id (the caption links to it), i = picture under img/ (default: the project's cover), fit:'contain' shows the whole picture (use for logos).
+window.SAMPLES=[
+ {k:'Things',s:[{p:'mastrena-iii'},{p:'oviso'},{p:'clover-vertica'},{p:'starbucks-ivy-pour-over'},{p:'draft-nitro'},{p:'the-ruse'},{p:'samsung'},{p:'braun-2'},{p:'reebok-deck-fitness'}]},
+ {k:'Places',s:[{p:'oviso',i:'oviso/08'},{p:'benesol',i:'benesol/16'},{p:'fiftythree',i:'fiftythree/00'}]},
+ {k:'Brands',s:[{p:'wrench',i:'wrench/07'},{p:'campfire',i:'campfire/00'},{p:'benesol',i:'benesol/11',fit:'contain'},{p:'pioneer-studios-2',i:'pioneer-studios-2/00',fit:'contain'}]},
+ {k:'Strategies',s:[{p:'green-thread-design-strategy'},{p:'crown'},{p:'excelsior'},{p:'amesco'}]},
+ {k:'Interactions',s:[{p:'campfire',i:'campfire/03'},{p:'benesol',i:'benesol/14'},{p:'clover-vertica',i:'clover-vertica/04'}]}
+];
